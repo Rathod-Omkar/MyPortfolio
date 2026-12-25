@@ -5,6 +5,10 @@ export const PROFILE = {
   email: "rathodomkar007@gmail.com",
   github: "https://github.com/Rathod-Omkar",
   githubHandle: "github.com/Rathod-Omkar",
+  linkedin: "https://www.linkedin.com/in/omkar-rathod-a31b9224a/",
+  linkedinHandle: "linkedin.com/in/omkar-rathod",
+  resumeUrl:
+    "https://drive.google.com/file/d/18sbuatoNi4xlrgvf0-d4DrsSsVzUIbcm/view?usp=sharing",
   status: "Open to opportunities",
   headlineLine1: "Hey, I'm Omkar",
   headlineLine2: "I build reliable software",

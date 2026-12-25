@@ -939,6 +939,12 @@ body {
   color: var(--pink);
 }
 
+.contact-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .contact-github {
   display: inline-flex;
   align-items: center;
@@ -963,6 +969,12 @@ body {
   border-top: 1px solid var(--border);
   font-size: 0.8rem;
   color: var(--ink-muted);
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
 .footer-link {

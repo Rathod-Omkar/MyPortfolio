@@ -31,7 +31,7 @@ export default function Navbar() {
 
         <div className="header-actions">
           <a
-            href="/resume.pdf"
+            href={PROFILE.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="resume-link"
@@ -70,7 +70,7 @@ export default function Navbar() {
           <a href="#about" onClick={closeMenu}>About</a>
           <a href="#contact" onClick={closeMenu}>Contact</a>
           <a
-            href="/resume.pdf"
+            href={PROFILE.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
             onClick={closeMenu}

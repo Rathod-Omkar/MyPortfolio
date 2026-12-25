@@ -19,14 +19,24 @@ export default function App() {
         </main>
         <footer className="site-footer">
           <span>© {new Date().getFullYear()} {PROFILE.name}</span>
-          <a
-            href={PROFILE.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="footer-link"
-          >
-            GitHub ↗
-          </a>
+          <div className="footer-links">
+            <a
+              href={PROFILE.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href={PROFILE.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
         </footer>
       </div>
     </>

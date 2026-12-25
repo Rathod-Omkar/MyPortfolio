@@ -492,6 +492,19 @@ body {
   border-radius: 8px;
 }
 
+.project-screenshot-fallback {
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--chill-white);
+  color: var(--ink-muted);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
 /* SVG Illustration tokens */
 .svg-caption {
   font-family: var(--font-body);

@@ -77,6 +77,21 @@ export const PROJECTS = [
     liveUrl: "https://entms.omkar.click/",
     repoUrl: "https://github.com/Rathod-Omkar/ENTMS",
   },
+  {
+    id: "mergecat",
+    title: "MERGECAT",
+    year: "2026",
+    summary:
+      "Vibecoded merge-cat game built just for fun — drop and combine matching cats in the browser.",
+    highlights: [
+      "Vibecoded side project built purely for fun",
+      "Drop-and-merge cat physics with combo progression",
+      "Playable live in the browser",
+    ],
+    tags: ["Vibecoded", "Three.js", "TypeScript", "Just for Fun"],
+    liveUrl: "https://mergecat.omkar.click/",
+    repoUrl: "https://github.com/Rathod-Omkar/MergeCat",
+  },
 ];
 
 export const FOCUS_ITEMS = [

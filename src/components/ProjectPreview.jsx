@@ -13,6 +13,10 @@ const SCREENSHOT_MAP = {
     src: "/images/entms.png",
     alt: "ENTMS application screenshot",
   },
+  mergecat: {
+    src: "/images/catmerge.png",
+    alt: "MergeCat game screenshot",
+  },
 };
 
 export default function ProjectPreview({ projectId }) {
@@ -22,7 +26,7 @@ export default function ProjectPreview({ projectId }) {
   if (!entry || failed) {
     return (
       <div className="project-screenshot-fallback" aria-label={`${projectId} preview`}>
-        <span>{projectId.toUpperCase()}</span>
+        <span>{projectId === "mergecat" ? "🐱 MERGECAT · JUST FOR FUN" : projectId.toUpperCase()}</span>
       </div>
     );
   }

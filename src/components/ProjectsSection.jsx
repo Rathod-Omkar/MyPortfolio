@@ -33,17 +33,23 @@ export default function ProjectsSection() {
 
       <div className="projects-grid">
         {PROJECTS.map((project) => (
-          <article key={project.id} className="project-card">
-            <button
-              type="button"
-              className="project-preview-btn"
-              onClick={() => setSelectedProject(project)}
-              aria-label={`Open details for ${project.title}`}
-            >
-              <div className="project-preview">
-                <ProjectPreview projectId={project.id} />
-              </div>
-            </button>
+          <article
+            key={project.id}
+            className="project-card"
+            role="button"
+            tabIndex={0}
+            aria-label={`Open details for ${project.title}`}
+            onClick={() => setSelectedProject(project)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                setSelectedProject(project);
+              }
+            }}
+          >
+            <div className="project-preview">
+              <ProjectPreview projectId={project.id} />
+            </div>
 
             <div className="project-body">
               <div className="project-title-row">
@@ -61,6 +67,7 @@ export default function ProjectsSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="project-link-primary"
+                  onClick={(e) => e.stopPropagation()}
                 >
                   Live Demo ↗
                 </a>
@@ -69,6 +76,7 @@ export default function ProjectsSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="project-link-secondary"
+                  onClick={(e) => e.stopPropagation()}
                 >
                   Code
                 </a>

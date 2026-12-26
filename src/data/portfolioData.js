@@ -20,16 +20,22 @@ export const PROFILE = {
 };
 
 export const TECH_STACK = [
+  // Languages
   { name: "JavaScript", badge: "JS" },
+  { name: "Java", badge: "J" },
+  { name: "Python", badge: "PY" },
+  // Frameworks & Runtime
   { name: "React", badge: "⚛" },
   { name: "Node.js", badge: "N" },
   { name: "Express", badge: "EX" },
+  // Databases
   { name: "PostgreSQL", badge: "PG" },
-  { name: "MySQL", badge: "M" },
+  { name: "MySQL", badge: "SQL" },
   { name: "MongoDB", badge: "M" },
-  { name: "Java", badge: "J" },
-  { name: "Python", badge: "PY" },
+  // Tools & Deployment
   { name: "Git", badge: "G" },
+  { name: "Vercel", badge: "▲" },
+  { name: "Render", badge: "R" },
 ];
 
 export const PROJECTS = [

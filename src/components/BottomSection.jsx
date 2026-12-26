@@ -1,20 +1,7 @@
-import { useState } from "react";
 import { FaLinkedin } from "react-icons/fa6";
 import { FOCUS_ITEMS, PROFILE } from "../data/portfolioData";
 
 export default function BottomSection() {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopyEmail = async () => {
-    try {
-      await navigator.clipboard.writeText(PROFILE.email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1800);
-    } catch {
-      window.location.href = `mailto:${PROFILE.email}`;
-    }
-  };
-
   const handleEmailClick = (e) => {
     const isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
     if (!isMobile) {
@@ -79,10 +66,14 @@ export default function BottomSection() {
             <span>Email Me</span>
           </a>
 
-          <button type="button" className="copy-email-btn" onClick={handleCopyEmail}>
-            <span>{PROFILE.email}</span>
-            <span className="copy-badge">{copied ? "Copied!" : "Copy"}</span>
-          </button>
+          <a
+            href={PROFILE.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-secondary btn-full"
+          >
+            <span>Resume ↗</span>
+          </a>
         </div>
 
         <div className="contact-socials">

@@ -8,21 +8,25 @@ import {
   SiMongodb,
   SiPython,
   SiGit,
+  SiVercel,
+  SiRender,
 } from "react-icons/si";
 import { FaJava } from "react-icons/fa6";
 import { TECH_STACK } from "../data/portfolioData";
 
 const ICON_MAP = {
   JavaScript: { Icon: SiJavascript, color: "#F7DF1E" },
+  Java: { Icon: FaJava, color: "#FD1843" },
+  Python: { Icon: SiPython, color: "#3776AB" },
   React: { Icon: SiReact, color: "#61DAFB" },
   "Node.js": { Icon: SiNodedotjs, color: "#339933" },
   Express: { Icon: SiExpress, color: "#181214" },
   PostgreSQL: { Icon: SiPostgresql, color: "#4169E1" },
   MySQL: { Icon: SiMysql, color: "#4479A1" },
   MongoDB: { Icon: SiMongodb, color: "#47A248" },
-  Java: { Icon: FaJava, color: "#FD1843" },
-  Python: { Icon: SiPython, color: "#3776AB" },
   Git: { Icon: SiGit, color: "#F05032" },
+  Vercel: { Icon: SiVercel, color: "#181214" },
+  Render: { Icon: SiRender, color: "#46E3B7" },
 };
 
 export default function TechStack() {
